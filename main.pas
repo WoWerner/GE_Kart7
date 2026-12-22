@@ -319,6 +319,7 @@ var
 
 begin
   Application.OnException    := @HandleException;
+
   slHelp                     := TStringlist.Create;
   slAusgabe                  := TStringList.create;
   slPersonenFeldNamen        := TStringList.create;
@@ -1229,7 +1230,7 @@ begin
 
   frmDM.dsetHelp.sql.Text := 'select * from '+global.sPersTablename+' where markiert <> ''0'' order by nachname, vorname';
   frmDM.dsetHelp.open;
-  ExportQueToCSVFile(frmDM.dsetHelp, sPrintPath+'Export.csv', ';', '"', true, false);
+  ExportQueToCSVFile(frmDM.dsetHelp, sPrintPath+'Export.csv', ';', '"', true, true);
   frmDM.dsetHelp.Close;
   frmDM.dbStatus(false); // DB schliessen
 end;
