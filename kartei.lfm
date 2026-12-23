@@ -1,8 +1,8 @@
 object frmKartei: TfrmKartei
-  Left = 311
+  Left = 331
   Height = 680
   Hint = 'Strg-Pos1: Erster Datensatz'#13#10'Bild hoch: Vorhergehender Datensatz'#13#10'Bild runter: Nächster Datensatz'#13#10'Strg-Ende: Letzter Datensatz'#13#10#13#10'Strg-S: Speichern'#13#10'Strg-P: Drucken'#13#10'Strg-F: Schnellsuche'#13#10#13#10'Mausrad: Datensatzwechsel'#13#10#13#10'F1: Hilfe'
-  Top = 52
+  Top = 137
   Width = 1000
   BorderIcons = [biSystemMenu]
   BorderStyle = bsDialog
@@ -12,7 +12,7 @@ object frmKartei: TfrmKartei
   KeyPreview = True
   Position = poScreenCenter
   ShowHint = True
-  LCLVersion = '4.6.0.0'
+  LCLVersion = '4.8.0.0'
   OnClose = FormClose
   OnCreate = FormCreate
   OnKeyDown = FormKeyDown
@@ -83,9 +83,9 @@ object frmKartei: TfrmKartei
     Height = 488
     Top = 161
     Width = 888
-    ActivePage = TSBesuch
+    ActivePage = TSAllgemein
     ParentFont = False
-    TabIndex = 5
+    TabIndex = 0
     TabOrder = 1
     OnChange = pcDetailsChange
     object TSAllgemein: TTabSheet

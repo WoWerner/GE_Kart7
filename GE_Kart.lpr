@@ -10,7 +10,7 @@ uses
   Forms, Main, Global, Controls, Dialogs, appsettings, Ausgabe, Freelist,
   help, input, PgmUpdate, uhttpdownloader, dm, dbflaz, lazcontrols,
   printer4lazarus, zcomponent, lazreport, kartei, DBGrid, STATINFO, suche, gd,
-  Windows;   //Mutex
+  Windows, html_anzeige;   //Mutex
 
 {$R *.res}
 
@@ -33,7 +33,6 @@ begin
         begin
           Try
 	    Application.Scaled:=True;
-            Application.Scaled:=True;
             Application.Title:='GE_Kart Verwaltungsprogramm für Kirchengemeinden';
             Application.Initialize;
             Application.CreateForm(TfrmMain, frmMain);
@@ -47,7 +46,6 @@ begin
             Application.CreateForm(TfrmFreieListe, frmFreieListe);
             Application.CreateForm(TfrmInput, frmInput);
             Application.CreateForm(TfrmPgmUpdate, frmPgmUpdate);
-
             if isconsole
               then
                 Application.Run

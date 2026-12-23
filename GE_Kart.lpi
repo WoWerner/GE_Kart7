@@ -22,9 +22,7 @@
     <VersionInfo>
       <UseVersionInfo Value="True"/>
       <MajorVersionNr Value="7"/>
-      <MinorVersionNr Value="5"/>
-      <RevisionNr Value="4"/>
-      <BuildNr Value="3"/>
+      <MinorVersionNr Value="6"/>
       <Language Value="0407"/>
       <StringTable CompanyName="Wolfgang Werner" FileDescription="GE_Kart: Verwaltungsprogramm für Kirchengemeinden" InternalName="GE_Kart.exe" LegalCopyright="Wolfgang Werner" OriginalFilename="GE_Kart.exe" ProductName="GE_Kart"/>
     </VersionInfo>
@@ -47,46 +45,48 @@
         </Mode0>
       </Modes>
     </RunParams>
-    <RequiredPackages Count="8">
+    <RequiredPackages Count="9">
       <Item1>
-        <PackageName Value="zcomponent"/>
+        <PackageName Value="TurboPowerIPro"/>
       </Item1>
       <Item2>
-        <PackageName Value="Printer4Lazarus"/>
-        <MinVersion Minor="5" Valid="True"/>
+        <PackageName Value="zcomponent"/>
       </Item2>
       <Item3>
-        <PackageName Value="SynEdit"/>
-        <MinVersion Major="1" Valid="True"/>
+        <PackageName Value="Printer4Lazarus"/>
+        <MinVersion Minor="5" Valid="True"/>
       </Item3>
       <Item4>
-        <PackageName Value="lazreport"/>
-        <MinVersion Minor="9" Release="8" Valid="True"/>
+        <PackageName Value="SynEdit"/>
+        <MinVersion Major="1" Valid="True"/>
       </Item4>
       <Item5>
-        <PackageName Value="LazControls"/>
-        <MinVersion Valid="True"/>
+        <PackageName Value="lazreport"/>
+        <MinVersion Minor="9" Release="8" Valid="True"/>
       </Item5>
       <Item6>
-        <PackageName Value="DBFLaz"/>
-        <MinVersion Minor="1" Release="1" Valid="True"/>
+        <PackageName Value="LazControls"/>
+        <MinVersion Valid="True"/>
       </Item6>
       <Item7>
-        <PackageName Value="FCL"/>
-        <MinVersion Major="1" Valid="True"/>
+        <PackageName Value="DBFLaz"/>
+        <MinVersion Minor="1" Release="1" Valid="True"/>
       </Item7>
       <Item8>
-        <PackageName Value="LCL"/>
+        <PackageName Value="FCL"/>
+        <MinVersion Major="1" Valid="True"/>
       </Item8>
+      <Item9>
+        <PackageName Value="LCL"/>
+      </Item9>
     </RequiredPackages>
-    <Units Count="38">
+    <Units Count="41">
       <Unit0>
         <Filename Value="GE_Kart.lpr"/>
         <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="43"/>
-        <CursorPos X="12" Y="37"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="34"/>
+        <CursorPos X="12" Y="36"/>
         <UsageCount Value="201"/>
         <Loaded Value="True"/>
       </Unit0>
@@ -97,8 +97,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="Main"/>
-        <TopLine Value="7"/>
-        <CursorPos Y="25"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="520"/>
+        <CursorPos X="49" Y="550"/>
         <UsageCount Value="201"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -108,8 +109,8 @@
         <IsPartOfProject Value="True"/>
         <UnitName Value="Global"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="26"/>
-        <CursorPos X="3" Y="67"/>
+        <TopLine Value="262"/>
+        <CursorPos X="14" Y="274"/>
         <UsageCount Value="201"/>
       </Unit2>
       <Unit3>
@@ -117,7 +118,7 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="1053"/>
         <CursorPos X="51" Y="1077"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit3>
       <Unit4>
         <Filename Value="input.pas"/>
@@ -126,7 +127,7 @@
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="151" Y="5"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit4>
       <Unit5>
         <Filename Value="dm.pas"/>
@@ -134,12 +135,10 @@
         <ComponentName Value="frmDM"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="3"/>
-        <TopLine Value="33"/>
-        <CursorPos X="34" Y="49"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="136"/>
+        <CursorPos X="29" Y="161"/>
         <UsageCount Value="200"/>
-        <Loaded Value="True"/>
-        <LoadedDesigner Value="True"/>
       </Unit5>
       <Unit6>
         <Filename Value="kartei.pas"/>
@@ -147,22 +146,23 @@
         <ComponentName Value="frmKartei"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="2"/>
-        <TopLine Value="642"/>
-        <CursorPos X="15" Y="659"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="660"/>
+        <CursorPos X="99" Y="677"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
       </Unit6>
       <Unit7>
         <Filename Value="vinfo.pas"/>
-        <UsageCount Value="195"/>
+        <UsageCount Value="190"/>
       </Unit7>
       <Unit8>
         <Filename Value="appsettings.pas"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="7"/>
         <CursorPos X="31" Y="10"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit8>
       <Unit9>
         <Filename Value="dbgrid.pas"/>
@@ -184,7 +184,7 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="42"/>
         <CursorPos X="3" Y="69"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit10>
       <Unit11>
         <Filename Value="STATINFO.PAS"/>
@@ -194,8 +194,8 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="statinfo"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="13"/>
-        <CursorPos X="31" Y="50"/>
+        <TopLine Value="16"/>
+        <CursorPos X="15" Y="44"/>
         <UsageCount Value="200"/>
       </Unit11>
       <Unit12>
@@ -229,13 +229,13 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="51"/>
         <CursorPos X="34" Y="58"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit14>
       <Unit15>
         <Filename Value="uscaledpi.pas"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="3" Y="3"/>
-        <UsageCount Value="188"/>
+        <UsageCount Value="183"/>
       </Unit15>
       <Unit16>
         <Filename Value="pgmupdate.pas"/>
@@ -246,14 +246,14 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="15"/>
         <CursorPos X="36" Y="31"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit16>
       <Unit17>
         <Filename Value="uhttpdownloader.pas"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="10"/>
         <CursorPos X="10" Y="34"/>
-        <UsageCount Value="194"/>
+        <UsageCount Value="189"/>
       </Unit17>
       <Unit18>
         <Filename Value="C:\lazarus\fpc\3.2.0\source\packages\regexpr\src\regexpr.pas"/>
@@ -261,20 +261,20 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="5234"/>
         <CursorPos X="3" Y="5246"/>
-        <UsageCount Value="10"/>
+        <UsageCount Value="5"/>
       </Unit18>
       <Unit19>
         <Filename Value="C:\Users\wwern\AppData\Local\Temp\Temp1_shttpclient.zip\Main.pas"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="163"/>
-        <UsageCount Value="8"/>
+        <UsageCount Value="3"/>
       </Unit19>
       <Unit20>
         <Filename Value="C:\lazarus\components\ZEOSDBO\src\component\ZAbstractRODataset.pas"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="1954"/>
         <CursorPos X="79" Y="1979"/>
-        <UsageCount Value="8"/>
+        <UsageCount Value="3"/>
         <DefaultSyntaxHighlighter Value="Delphi"/>
       </Unit20>
       <Unit21>
@@ -283,13 +283,13 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="345"/>
         <CursorPos X="15" Y="366"/>
-        <UsageCount Value="10"/>
+        <UsageCount Value="5"/>
       </Unit21>
       <Unit22>
         <Filename Value="C:\lazarus\components\synapse40\source\lib\synautil.pas"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="71" Y="2030"/>
-        <UsageCount Value="8"/>
+        <UsageCount Value="3"/>
       </Unit22>
       <Unit23>
         <Filename Value="C:\lazarus\lcl\forms.pp"/>
@@ -297,32 +297,24 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="712"/>
         <CursorPos X="14" Y="741"/>
-        <UsageCount Value="18"/>
+        <UsageCount Value="13"/>
       </Unit23>
       <Unit24>
         <Filename Value="C:\lazarus\lcl\graphics.pp"/>
         <UnitName Value="Graphics"/>
         <EditorIndex Value="-1"/>
-        <TopLine Value="54"/>
-        <CursorPos X="14" Y="69"/>
-        <UsageCount Value="3"/>
+        <TopLine Value="2340"/>
+        <CursorPos X="3" Y="2342"/>
+        <UsageCount Value="36"/>
       </Unit24>
       <Unit25>
-        <Filename Value="C:\lazarus\lcl\controls.pp"/>
-        <UnitName Value="Controls"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="1567"/>
-        <CursorPos X="29" Y="1589"/>
-        <UsageCount Value="4"/>
-      </Unit25>
-      <Unit26>
         <Filename Value="..\..\Lazarus\shared\appsettings.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="28" Y="4"/>
-        <UsageCount Value="116"/>
-      </Unit26>
-      <Unit27>
+        <UsageCount Value="180"/>
+      </Unit25>
+      <Unit26>
         <Filename Value="..\..\Lazarus\shared\ausgabe.pas"/>
         <IsPartOfProject Value="True"/>
         <HasResources Value="True"/>
@@ -330,9 +322,9 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="28"/>
         <CursorPos X="3" Y="51"/>
-        <UsageCount Value="116"/>
-      </Unit27>
-      <Unit28>
+        <UsageCount Value="180"/>
+      </Unit26>
+      <Unit27>
         <Filename Value="..\..\Lazarus\shared\freelist.pas"/>
         <IsPartOfProject Value="True"/>
         <HasResources Value="True"/>
@@ -340,193 +332,231 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="131"/>
         <CursorPos X="61" Y="172"/>
-        <UsageCount Value="116"/>
-      </Unit28>
-      <Unit29>
+        <UsageCount Value="180"/>
+      </Unit27>
+      <Unit28>
         <Filename Value="..\..\Lazarus\shared\help.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="4"/>
-        <TopLine Value="93"/>
-        <CursorPos X="15" Y="918"/>
-        <UsageCount Value="116"/>
-        <Loaded Value="True"/>
-      </Unit29>
-      <Unit30>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1293"/>
+        <CursorPos X="24" Y="1307"/>
+        <UsageCount Value="180"/>
+      </Unit28>
+      <Unit29>
         <Filename Value="..\..\Lazarus\shared\input.pas"/>
         <IsPartOfProject Value="True"/>
         <HasResources Value="True"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="12" Y="21"/>
-        <UsageCount Value="116"/>
-      </Unit30>
-      <Unit31>
+        <UsageCount Value="180"/>
+      </Unit29>
+      <Unit30>
         <Filename Value="..\..\Lazarus\shared\pgmupdate.pas"/>
         <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmPgmUpdate"/>
         <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
         <UnitName Value="PgmUpdate"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="16" Y="25"/>
-        <UsageCount Value="116"/>
-      </Unit31>
-      <Unit32>
+        <TopLine Value="36"/>
+        <CursorPos X="36" Y="41"/>
+        <UsageCount Value="180"/>
+      </Unit30>
+      <Unit31>
         <Filename Value="..\..\Lazarus\shared\uhttpdownloader.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
-        <UsageCount Value="116"/>
-      </Unit32>
-      <Unit33>
+        <UsageCount Value="180"/>
+      </Unit31>
+      <Unit32>
         <Filename Value="..\..\Lazarus\shared\vinfo.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
-        <UsageCount Value="116"/>
-      </Unit33>
-      <Unit34>
+        <UsageCount Value="180"/>
+      </Unit32>
+      <Unit33>
         <Filename Value="dm.lfm"/>
         <HasResources Value="True"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="78" Y="16"/>
-        <UsageCount Value="6"/>
+        <UsageCount Value="1"/>
         <DefaultSyntaxHighlighter Value="LFM"/>
-      </Unit34>
-      <Unit35>
+      </Unit33>
+      <Unit34>
         <Filename Value="C:\lazarus\components\lazreport\source\lr_e_csv.pas"/>
         <UnitName Value="LR_E_CSV"/>
         <EditorIndex Value="-1"/>
-        <UsageCount Value="17"/>
-      </Unit35>
-      <Unit36>
+        <UsageCount Value="12"/>
+      </Unit34>
+      <Unit35>
         <Filename Value="C:\lazarus\components\zeosdbo\src\dbc\ZDbcLogging.pas"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="65"/>
         <CursorPos X="3" Y="83"/>
-        <UsageCount Value="19"/>
+        <UsageCount Value="14"/>
         <DefaultSyntaxHighlighter Value="Delphi"/>
-      </Unit36>
-      <Unit37>
+      </Unit35>
+      <Unit36>
         <Filename Value="C:\lazarus\fpc\3.2.2\source\packages\fcl-db\src\base\fields.inc"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="304"/>
         <CursorPos X="3" Y="338"/>
-        <UsageCount Value="10"/>
+        <UsageCount Value="5"/>
+      </Unit36>
+      <Unit37>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\sysutils\datih.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="130"/>
+        <CursorPos X="10" Y="141"/>
+        <UsageCount Value="35"/>
       </Unit37>
+      <Unit38>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\sysutils\dati.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="563"/>
+        <CursorPos X="63" Y="565"/>
+        <UsageCount Value="35"/>
+      </Unit38>
+      <Unit39>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\sysutils\sysinth.inc"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="63" Y="21"/>
+        <UsageCount Value="26"/>
+      </Unit39>
+      <Unit40>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmHtmlAnzeige"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="17"/>
+        <CursorPos X="3" Y="49"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit40>
     </Units>
-    <JumpHistory Count="29" HistoryIndex="28">
+    <JumpHistory Count="30" HistoryIndex="29">
       <Position1>
         <Filename Value="main.pas"/>
-        <Caret Line="2523" Column="19" TopLine="2508"/>
+        <Caret Line="499" Column="28" TopLine="478"/>
       </Position1>
       <Position2>
         <Filename Value="main.pas"/>
-        <Caret Line="336" Column="3" TopLine="320"/>
+        <Caret Line="322" TopLine="309"/>
       </Position2>
       <Position3>
         <Filename Value="main.pas"/>
-        <Caret Line="2522" Column="25" TopLine="2507"/>
+        <Caret Line="934" Column="64" TopLine="871"/>
       </Position3>
       <Position4>
         <Filename Value="main.pas"/>
-        <Caret Line="237" Column="19" TopLine="224"/>
+        <Caret Line="927" Column="17" TopLine="792"/>
       </Position4>
       <Position5>
         <Filename Value="main.pas"/>
-        <Caret Line="237" Column="19" TopLine="224"/>
+        <Caret Line="933" Column="60" TopLine="921"/>
       </Position5>
       <Position6>
         <Filename Value="main.pas"/>
-        <Caret Line="2484" Column="42" TopLine="2476"/>
+        <Caret Line="10" Column="78"/>
       </Position6>
       <Position7>
         <Filename Value="main.pas"/>
-        <Caret Line="208" Column="15" TopLine="187"/>
+        <Caret Line="70" Column="14" TopLine="51"/>
       </Position7>
       <Position8>
         <Filename Value="main.pas"/>
-        <Caret Line="2445" Column="3" TopLine="2442"/>
+        <Caret Line="172" Column="24" TopLine="153"/>
       </Position8>
       <Position9>
         <Filename Value="main.pas"/>
-        <Caret Line="2444" Column="3" TopLine="2441"/>
+        <Caret Line="889" Column="92" TopLine="869"/>
       </Position9>
       <Position10>
         <Filename Value="main.pas"/>
-        <Caret Line="2443" Column="3" TopLine="2440"/>
+        <Caret Line="1233" Column="83" TopLine="1217"/>
       </Position10>
       <Position11>
         <Filename Value="main.pas"/>
-        <Caret Line="2442" Column="3" TopLine="2439"/>
+        <Caret Line="2505" Column="3" TopLine="2502"/>
       </Position11>
       <Position12>
         <Filename Value="main.pas"/>
-        <Caret Line="2449" Column="29" TopLine="2439"/>
+        <Caret Line="1233" Column="18" TopLine="1222"/>
       </Position12>
       <Position13>
-        <Filename Value="main.pas"/>
-        <Caret Line="2717" Column="11" TopLine="2708"/>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
       </Position13>
       <Position14>
         <Filename Value="main.pas"/>
-        <Caret Line="2670" Column="5" TopLine="2656"/>
+        <Caret Line="531" Column="37" TopLine="512"/>
       </Position14>
       <Position15>
         <Filename Value="main.pas"/>
-        <Caret Line="2717" Column="3" TopLine="2690"/>
+        <Caret Line="532" Column="17" TopLine="519"/>
       </Position15>
       <Position16>
         <Filename Value="main.pas"/>
-        <Caret Line="3053" Column="43" TopLine="3053"/>
+        <Caret Line="539" Column="39" TopLine="524"/>
       </Position16>
       <Position17>
         <Filename Value="main.pas"/>
-        <Caret Line="2672" Column="15" TopLine="2654"/>
+        <Caret Line="792" Column="59" TopLine="788"/>
       </Position17>
       <Position18>
-        <Filename Value="main.pas"/>
-        <Caret Line="3232" Column="56" TopLine="3139"/>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <Caret Line="22" Column="54"/>
       </Position18>
       <Position19>
-        <Filename Value="dm.pas"/>
-        <Caret Line="404" Column="11" TopLine="368"/>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <Caret Line="21" Column="54"/>
       </Position19>
       <Position20>
-        <Filename Value="dm.pas"/>
-        <Caret Line="400" Column="108" TopLine="368"/>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <Caret Line="34" Column="34"/>
       </Position20>
       <Position21>
-        <Filename Value="dm.pas"/>
-        <Caret Line="50" TopLine="33"/>
+        <Filename Value="main.pas"/>
+        <Caret Line="546" Column="17" TopLine="527"/>
       </Position21>
       <Position22>
         <Filename Value="main.pas"/>
-        <Caret Line="2954" Column="16" TopLine="2750"/>
+        <Caret Line="243" Column="3" TopLine="232"/>
       </Position22>
       <Position23>
         <Filename Value="main.pas"/>
-        <Caret Line="1462" Column="11" TopLine="1444"/>
+        <Caret Line="25" Column="21" TopLine="7"/>
       </Position23>
       <Position24>
         <Filename Value="main.pas"/>
-        <Caret Line="2967" Column="30" TopLine="2947"/>
+        <Caret Line="543" Column="81" TopLine="527"/>
       </Position24>
       <Position25>
-        <Filename Value="main.pas"/>
-        <Caret Line="2757" Column="16" TopLine="2562"/>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <Caret Line="29" TopLine="11"/>
       </Position25>
       <Position26>
-        <Filename Value="main.pas"/>
-        <Caret Line="2781" Column="38" TopLine="2751"/>
+        <Filename Value="kartei.pas"/>
+        <Caret Line="414" Column="57" TopLine="284"/>
       </Position26>
       <Position27>
         <Filename Value="main.pas"/>
-        <Caret Line="2993" Column="53" TopLine="2972"/>
+        <Caret Line="419" Column="51" TopLine="403"/>
       </Position27>
       <Position28>
         <Filename Value="main.pas"/>
-        <Caret Line="3164" TopLine="3088"/>
+        <Caret Line="411" Column="97" TopLine="396"/>
       </Position28>
       <Position29>
-        <Filename Value="main.pas"/>
-        <Caret Line="2985" Column="64" TopLine="2795"/>
+        <Filename Value="kartei.pas"/>
+        <Caret Line="677" Column="99" TopLine="660"/>
       </Position29>
+      <Position30>
+        <Filename Value="..\..\Lazarus\shared\html_anzeige.pas"/>
+        <Caret Line="31" TopLine="7"/>
+      </Position30>
     </JumpHistory>
   </ProjectOptions>
   <CompilerOptions>
@@ -537,7 +567,7 @@
     </Target>
     <SearchPaths>
       <IncludeFiles Value="$(ProjOutDir)"/>
-      <OtherUnitFiles Value="C:\lazarus\components\synapse\;..\..\Lazarus\shared"/>
+      <OtherUnitFiles Value="C:\lazarus\components\synapse\;..\..\Lazarus\shared;C:\lazarus\components\markdown\source\"/>
       <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
     </SearchPaths>
     <Linking>
@@ -560,7 +590,7 @@
         <WatchScope Value="wpsLocal"/>
         <WatchKind Value="wpkWrite"/>
         <Source Value="main.pas"/>
-        <Line Value="2518"/>
+        <Line Value="2545"/>
       </Item1>
       <Item2>
         <Kind Value="bpkSource"/>
