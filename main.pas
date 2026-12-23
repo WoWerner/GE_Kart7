@@ -22,6 +22,7 @@ uses
   DB,
   LR_DBSet,
   LR_Class,
+  MarkdownProcessor,
   Windows;
 
 type
@@ -235,6 +236,7 @@ uses
   freelist,
   Translations,
   PgmUpdate,
+  html_anzeige,
   appsettings,
   Clipbrd,
   LCLIntf,       // Openurl
@@ -316,6 +318,8 @@ var
   sRelease : String;
   INI      : TINIFile;
   dpiScale : double;
+  MD       : TMarkdownProcessor;
+  HTML     : string;
 
 begin
   Application.OnException    := @HandleException;
@@ -520,14 +524,31 @@ begin
     then
       begin
         try
-          slHelp.LoadFromFile('releasenote_'+GetProductVersionString+'.txt');
+          slHelp.LoadFromFile('releasenote_'+GetProductVersionString+'.md');
         except
           slHelp.Text:='';
         end;
         if slHelp.Text <> ''
           then
-            if MessageDlg(slHelp.Text, mtConfirmation, [mbYes, mbNo],0) = mrNo
-              then help.WriteIniVal(sIniFile, 'Programm', 'Version', GetProductVersionString);
+            begin
+              Application.CreateForm(TfrmHtmlAnzeige, frmHtmlAnzeige);
+              if ScaleFactor <> 1 then frmHtmlAnzeige.ScaleBy(round(ScaleFactor*100),100);
+              frmHtmlAnzeige.Caption:='Releasenotes';
+              MD := TMarkdownProcessor.CreateDialect(mdCommonMark);
+              try
+                HTML := MD.Process(slHelp.Text);
+              finally
+                MD.Free;
+              end;
+              frmHtmlAnzeige.HTMLPanel.SetHtmlFromStr(
+                '<html><head>' +
+                '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">' +
+                '</head><body>' +
+                HTML +
+                '</body></html>'
+              );
+              if frmHtmlAnzeige.ShowModal = mrNo then help.WriteIniVal(sIniFile, 'Programm', 'Version', GetProductVersionString);
+            end;
         slHelp.Clear;
       end;
 
@@ -733,8 +754,8 @@ end;
 procedure TfrmMain.btnKarteiClick(Sender: TObject);
 begin
   GetGemeindenFromDB;
-  kartei.frmKartei.ScaleBy(round(ScaleFactor*100),100);
-  kartei.frmKartei.ShowModal;
+  if ScaleFactor <> 1 then frmKartei.ScaleBy(round(ScaleFactor*100),100);
+  frmKartei.ShowModal;
 end;
 
 procedure TfrmMain.btnAktuellesClick(Sender: TObject);
