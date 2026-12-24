@@ -47,10 +47,10 @@ const
   sSQL_GD_DEL        = 'Delete from '+sGDTablename+    ' where GdID=%s';
 
   //Person löschen
-  sSQL_Komm_Pes_DEL  = 'Delete from '+sKommTablename+  ' where PersonenID=%s';
-  sSQL_Besuch_Pes_DEL= 'Delete from '+sBesuchTablename+' where PersonenID=%s';
-  sSQL_Kind_Pes_DEL  = 'Delete from '+sKindTablename+  ' where PersonenID=%s';
-  sSQL_Pers_DEL      = 'Delete from '+sPersTablename+  ' where PersonenID=%s';
+  sSQL_Komm_Pers_DEL   = 'Delete from '+sKommTablename+  ' where PersonenID=%s';
+  sSQL_Besuch_Pers_DEL = 'Delete from '+sBesuchTablename+' where PersonenID=%s';
+  sSQL_Kind_Pers_DEL   = 'Delete from '+sKindTablename+  ' where PersonenID=%s';
+  sSQL_Pers_DEL        = 'Delete from '+sPersTablename+  ' where PersonenID=%s';
 
   //Person anlegen
   sSQL_Pers_New      = 'INSERT INTO '+sPersTablename+  ' (Vorname, Nachname, Markiert, Abgang, Gemeinde) VALUES (''????'', ''????'', 0, 0, ''%s'')';

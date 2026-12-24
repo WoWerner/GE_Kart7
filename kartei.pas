@@ -1055,9 +1055,9 @@ begin
     frmDM.dsetPERSONEN.FieldByName('Nachname').AsString +
     ' " gelöscht werden?', mtConfirmation, [mbYes, mbNo], 0) = mrYes then
   begin
-    frmDM.ExecSQL(Format(sSQL_Komm_Pes_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
-    frmDM.ExecSQL(Format(sSQL_Besuch_Pes_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
-    frmDM.ExecSQL(Format(sSQL_Kind_Pes_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
+    frmDM.ExecSQL(Format(sSQL_Komm_Pers_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
+    frmDM.ExecSQL(Format(sSQL_Besuch_Pers_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
+    frmDM.ExecSQL(Format(sSQL_Kind_Pers_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
     frmDM.ExecSQL(Format(sSQL_Pers_DEL, [frmDM.dsetPERSONEN.FieldByName('PersonenID').AsString]));
     frmDM.dsetPERSONEN.Refresh;
     berechnen := True;
