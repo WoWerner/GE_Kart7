@@ -314,12 +314,13 @@ end;
 procedure TfrmMain.FormCreate(Sender: TObject);
 
 var
-  HTTP     : THTTPSend;
-  sRelease : String;
-  INI      : TINIFile;
-  dpiScale : double;
-  MD       : TMarkdownProcessor;
-  HTML     : string;
+  HTTP           : THTTPSend;
+  sRelease       : String;
+  INI            : TINIFile;
+  dpiScale       : double;
+  MD             : TMarkdownProcessor;
+  HTML           : string;
+  frmHtmlAnzeige : TfrmHtmlAnzeige;
 
 begin
   Application.OnException    := @HandleException;
@@ -531,23 +532,27 @@ begin
         if slHelp.Text <> ''
           then
             begin
-              Application.CreateForm(TfrmHtmlAnzeige, frmHtmlAnzeige);
-              if ScaleFactor <> 1 then frmHtmlAnzeige.ScaleBy(round(ScaleFactor*100),100);
-              frmHtmlAnzeige.Caption:='Releasenotes';
-              MD := TMarkdownProcessor.CreateDialect(mdCommonMark);
+              frmHtmlAnzeige := TfrmHtmlAnzeige.Create(nil);
               try
-                HTML := MD.Process(slHelp.Text);
+                if ScaleFactor <> 1 then frmHtmlAnzeige.ScaleBy(round(ScaleFactor*100),100);
+                frmHtmlAnzeige.Caption:='Releasenotes';
+                MD := TMarkdownProcessor.CreateDialect(mdCommonMark);
+                try
+                  HTML := MD.Process(slHelp.Text);
+                finally
+                  MD.Free;
+                end;
+                frmHtmlAnzeige.HTMLPanel.SetHtmlFromStr(
+                  '<html><head>' +
+                  '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">' +
+                  '</head><body>' +
+                  HTML +
+                  '</body></html>'
+                );
+                if frmHtmlAnzeige.ShowModal = mrNo then help.WriteIniVal(sIniFile, 'Programm', 'Version', GetProductVersionString);
               finally
-                MD.Free;
+                frmHtmlAnzeige.Free;
               end;
-              frmHtmlAnzeige.HTMLPanel.SetHtmlFromStr(
-                '<html><head>' +
-                '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">' +
-                '</head><body>' +
-                HTML +
-                '</body></html>'
-              );
-              if frmHtmlAnzeige.ShowModal = mrNo then help.WriteIniVal(sIniFile, 'Programm', 'Version', GetProductVersionString);
             end;
         slHelp.Clear;
       end;
